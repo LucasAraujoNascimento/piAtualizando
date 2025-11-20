@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionStore - Sua Loja de Roupas Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Logo/Logo.png" alt="FashionStore - Sua Loja de Roupas" class="logo-image">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions" id="userActions"></div>
+    </div>
+</header>
+
+<section class="banner">
+    <div class="container">
+        <img src="Banners/Banner principal.png" alt="Coleção de Verão 2023" class="banner-image">
+    </div>
+</section>
+
+<section class="products">
+    <div class="container">
+        <h2 class="section-title">Nossos Produtos</h2>
+
+        <div class="product-form">
+            <h3 id="formTitle">Adicionar Novo Produto</h3>
+            <form id="productForm">
+                <input type="hidden" id="productId">
+                <div class="form-group">
+                    <label for="productName">Nome do Produto:</label>
+                    <input type="text" id="productName" required>
+                </div>
+                <div class="form-group">
+                    <label for="productPrice">Preço (R$):</label>
+                    <input type="number" id="productPrice" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="productCategory">Categoria:</label>
+                    <select id="productCategory" required>
+                        <option value="">Selecione uma categoria</option>
+                        <option value="masculina">Masculina</option>
+                        <option value="feminina">Feminina</option>
+                        <option value="infantil">Infantil</option>
+                        <option value="acessorios">Acessórios</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="productDescription">Descrição:</label>
+                    <textarea id="productDescription" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="saveProductBtn">Salvar Produto</button>
+                    <button type="button" id="cancelEditBtn" style="display: none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <h2 class="section-title">Nossa História</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>A LLWG nasceu como um projeto acadêmico com a missão de oferecer roupas femininas de qualidade a preços acessíveis. Nosso foco é empoderar mulheres através da moda, oferecendo peças que combinam estilo, conforto e autenticidade.</p>
+                <p>Nossa filosofia é simples: oferecer moda feminina com qualidade, preço justo e um atendimento excepcional. Acreditamos que a moda é uma poderosa forma de expressão pessoal e queremos ajudar nossas clientes a encontrar peças que reflitam sua personalidade única.</p>
+                <p>Como parte de nosso compromisso com o desenvolvimento acadêmico, priorizamos a inovação e a criatividade em todos os aspectos do nosso ecommerce, desde a seleção das peças até a experiência de compra online.</p>
+            </div>
+            <div class="about-image">
+                <img src="Mockup/Mockup.png" alt="História da FashionStore">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <div class="container">
+        <h2 class="section-title">Entre em Contato</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Informações de Contato</h3>
+                <p><strong>Endereço:</strong> Av. Eng. Eusébio Stevaux, 823 - Santo Amaro, São Paulo - SP, 04696-000</p>
+                <p><strong>Telefone:</strong> (11) 5682-7300</p>
+                <p><strong>Email:</strong> contato@llwg.com.br</p>
+                <p><strong>Horário de Funcionamento:</strong> Segunda a Sábado, das 9h às 18h</p>
+            </div>
+            <div class="contact-form">
+                <h3>Envie uma Mensagem</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Nome:</label>
+                        <input type="text" id="contactName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email:</label>
+                        <input type="email" id="contactEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Mensagem:</label>
+                        <textarea id="contactMessage" required></textarea>
+                    </div>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 LLWG - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+<div id="confirmationModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="confirmationTitle">Confirmar Exclusão</h2>
+        <p id="confirmationMessage">Tem certeza que deseja excluir este produto?</p>
+        <div class="modal-actions">
+            <button id="confirmActionBtn">Confirmar</button>
+            <button id="cancelActionBtn">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

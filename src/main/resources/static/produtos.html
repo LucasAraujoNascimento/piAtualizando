@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - LLWG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-produtos.css">
+</head>
+<body>
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Logo/Logo.png" alt="FashionStore - Sua Loja de Roupas" class="logo-image">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html" class="active">Produtos</a></li>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions" id="userActions">
+            <a href="login.html" class="btn-login">Login</a>
+        </div>
+    </div>
+</header>
+
+<section class="banner">
+    <div class="container banner-content">
+        <img src="Banners/Banner podutos.png" alt="Coleção de Verão 2023" class="banner-image">
+    </div>
+</section>
+
+<section class="categories">
+    <div class="container">
+        <h2 class="section-title">Categorias</h2>
+        <div class="categories-grid">
+            <div class="category-card" data-category="vestidos">
+                <div class="category-image">
+                    <img src="Categorias img/vestido.png" alt="Vestidos">
+                </div>
+                <h3>Vestidos</h3>
+            </div>
+            <div class="category-card" data-category="blusas">
+                <div class="category-image">
+                    <img src="Categorias img/sapatos.png" alt="Blusas">
+                </div>
+                <h3>Sapatos</h3>
+            </div>
+            <div class="category-card" data-category="calcas">
+                <div class="category-image">
+                    <img src="Categorias img/calça.png" alt="Calças">
+                </div>
+                <h3>Calças</h3>
+            </div>
+            <div class="category-card" data-category="saias">
+                <div class="category-image">
+                    <img src="Categorias img/saia.png" alt="Saias">
+                </div>
+                <h3>Saias</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="product-carousel" data-category="vestidos">
+    <div class="container">
+        <div class="carousel-header">
+            <h2>Vestidos</h2>
+            <div class="carousel-nav">
+                <button class="carousel-prev" data-category="vestidos">&#10094;</button>
+                <button class="carousel-next" data-category="vestidos">&#10095;</button>
+            </div>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel-track" data-category="vestidos"></div>
+        </div>
+    </div>
+</section>
+
+<section class="product-carousel" data-category="blusas">
+    <div class="container">
+        <div class="carousel-header">
+            <h2>Blusas</h2>
+            <div class="carousel-nav">
+                <button class="carousel-prev" data-category="blusas">&#10094;</button>
+                <button class="carousel-next" data-category="blusas">&#10095;</button>
+            </div>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel-track" data-category="blusas"></div>
+        </div>
+    </div>
+</section>
+
+<section class="product-carousel" data-category="calcas">
+    <div class="container">
+        <div class="carousel-header">
+            <h2>Calças</h2>
+            <div class="carousel-nav">
+                <button class="carousel-prev" data-category="calcas">&#10094;</button>
+                <button class="carousel-next" data-category="calcas">&#10095;</button>
+            </div>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel-track" data-category="calcas"></div>
+        </div>
+    </div>
+</section>
+
+<section class="product-carousel" data-category="saias">
+    <div class="container">
+        <div class="carousel-header">
+            <h2>Saias</h2>
+            <div class="carousel-nav">
+                <button class="carousel-prev" data-category="saias">&#10094;</button>
+                <button class="carousel-next" data-category="saias">&#10095;</button>
+            </div>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel-track" data-category="saias"></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2023 LLWG - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="script-produtos.js"></script>
+</body>
+</html>

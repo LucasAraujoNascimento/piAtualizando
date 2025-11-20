@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - LLWG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-login.css">
+</head>
+<body>
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Logo/Logo.png" alt="FashionStore - Sua Loja de Roupas" class="logo-image">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="#">História</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions" id="userActions"></div>
+    </div>
+</header>
+
+<section class="auth-container">
+    <div class="container">
+        <div class="auth-form">
+            <h2>Criar Conta</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="name">Nome completo:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirmar senha:</label>
+                    <input type="password" id="confirmPassword" required>
+                </div>
+                <button type="submit" class="btn-auth">Criar Conta</button>
+            </form>
+            <p class="auth-link">
+                Já tem uma conta? <a href="login.html">Faça login aqui</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2023 LLWG - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+<script src="script-signup.js"></script>
+</body>
+</html>
